@@ -1,4 +1,9 @@
 # NASA Spacecraft Anomaly Detection
+## 🚀 Live Demo
+
+Explore the deployed NASA Spacecraft Anomaly Detection Dashboard:
+
+**[Open Live Dashboard](https://nasa-spacecraft-anomaly-detection-8ex5xuhfvgpueptwpjfkzj.streamlit.app/)**
 
 A machine learning project that investigates anomaly detection in historical NASA spacecraft telemetry using deep learning and traditional machine learning techniques.
 
