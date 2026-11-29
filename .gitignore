@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Mac
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project Data (Large Files)
+data/raw/*
+data/processed/*
+!data/processed/.gitkeep
+
+# Model Weights (Large Files)
+models/*.pth
+models/*.pt
+models/*.pkl
+
+# Outputs
+outputs/
+
+# PyTest
+.pytest_cache/
+
+# AI Agents
+.agents/
+.claude/
+
+# IDE
+.vscode/
+.idea/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python testing and coverage
+.coverage
+htmlcov/
+
+dashboard/app_backup.py
