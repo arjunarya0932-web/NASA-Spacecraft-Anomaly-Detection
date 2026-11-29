@@ -18,6 +18,14 @@ The current model comparison focuses on the LSTM Autoencoder and Isolation Fores
 
 ## Dataset
 
+## Telemetry Visualization
+
+![NASA SMAP P-1 Telemetry](docs/images/smap_p1_telemetry.png)
+
+## LSTM Reconstruction Error Analysis
+
+![LSTM Reconstruction Errors](docs/images/lstm_reconstruction_errors.png)
+
 **Dataset:** [NASA SMAP/MSL Telemetry Anomaly Detection Benchmark](https://huggingface.co/datasets/appleparan/telemanom)
 
 **Channel:** SMAP P-1
@@ -178,7 +186,7 @@ The dashboard uses validation-calibrated thresholds and evaluates predictions ag
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/arjunarya0932-web/NASA-Spacecraft-Anomaly-Detection.git)
 cd NASA-Spacecraft-Anomaly-Detection
 ```
 
